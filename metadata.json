@@ -1,0 +1,5 @@
+{
+  "name": "Bulk Image Generator",
+  "description": "An application to generate multiple images in bulk by uploading a JSON file of prompts. It uses the Gemini API to create images based on the provided text descriptions.",
+  "requestFramePermissions": []
+}
